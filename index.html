@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Teboho Xaba | Frontend Software Engineer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <style>
+      :root {
+        --bg-primary: #0a0e17;
+        --bg-secondary: #111827;
+        --text-primary: #f3f4f6;
+        --text-secondary: #9ca3af;
+        --accent: #60a5fa;
+        --card: #1f2937;
+      }
+
+      [data-theme="light"] {
+        --bg-primary: #f8fafc;
+        --bg-secondary: #ffffff;
+        --text-primary: #0f172a;
+        --text-secondary: #475569;
+        --accent: #2563eb;
+        --card: #f1f5f9;
+      }
+
+      body {
+        background-color: var(--bg-primary);
+        color: var(--text-primary);
+        transition: background-color 0.5s ease, color 0.5s ease;
+      }
+
+      .animate-fade-up {
+        opacity: 0;
+        transform: translateY(40px) scale(0.96);
+        transition: opacity 1.1s cubic-bezier(0.22, 1, 0.36, 1),
+          transform 1.1s cubic-bezier(0.22, 1, 0.36, 1);
+      }
+
+      .animate-fade-up.visible {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+
+      #alternating-text {
+        transition: all 800ms cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      .theme-toggle {
+        transition: transform 0.4s ease;
+      }
+
+      .theme-toggle:hover {
+        transform: rotate(15deg) scale(1.15);
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header
+      class="fixed top-0 left-0 right-0 z-50 transition-all duration-500 backdrop-blur-sm"
+    >
+      <div class="mx-auto max-w-7xl px-6 lg:px-8">
+        <div class="flex items-center justify-between h-20">
+          <a
+            href="#"
+            class="text-2xl font-bold tracking-tight hover:text-[var(--accent)] transition-colors"
+          >
+            Teboho
+          </a>
+
+          <div class="flex items-center gap-8">
+            <nav class="hidden md:flex items-center space-x-10">
+              <a
+                href="#home"
+                class="hover:text-[var(--accent)] transition-colors"
+                >Home</a
+              >
+              <a
+                href="#skills"
+                class="hover:text-[var(--accent)] transition-colors"
+                >Skills</a
+              >
+              <a
+                href="#projects"
+                class="hover:text-[var(--accent)] transition-colors"
+                >Projects</a
+              >
+              <a
+                href="#contact"
+                class="hover:text-[var(--accent)] transition-colors"
+                >Contact</a
+              >
+            </nav>
+
+            <!-- Theme Toggle -->
+            <button
+              id="theme-toggle"
+              class="text-2xl focus:outline-none theme-toggle"
+              aria-label="Toggle theme"
+            >
+              <i class="fas fa-moon"></i>
+            </button>
+
+            <button id="menu-btn" class="md:hidden text-2xl focus:outline-none">
+              <i class="fas fa-bars"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div id="mobile-menu" class="hidden md:hidden border-t backdrop-blur-lg">
+        <div class="px-6 py-8 flex flex-col space-y-6">
+          <a href="#home" class="text-lg hover:text-[var(--accent)] transition"
+            >Home</a
+          >
+          <a
+            href="#skills"
+            class="text-lg hover:text-[var(--accent)] transition"
+            >Skills</a
+          >
+          <a
+            href="#projects"
+            class="text-lg hover:text-[var(--accent)] transition"
+            >Projects</a
+          >
+          <a
+            href="#contact"
+            class="text-lg hover:text-[var(--accent)] transition"
+            >Contact</a
+          >
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section
+      id="home"
+      class="min-h-screen flex items-center justify-center px-6 pt-20"
+    >
+      <div class="text-center max-w-4xl mx-auto">
+        <h1
+          class="text-6xl sm:text-7xl md:text-8xl font-extrabold tracking-tight mb-5 md:mb-7"
+        >
+          Hi 👋🏽
+        </h1>
+
+        <div
+          class="text-5xl sm:text-6xl md:text-7xl font-bold tracking-tight mb-8 md:mb-12 flex flex-col sm:flex-row sm:items-baseline sm:justify-center gap-4 sm:gap-6"
+        >
+          <span>I'm</span>
+
+          <div
+            class="relative inline-block min-w-[340px] sm:min-w-[450px] md:min-w-[580px] text-center sm:text-center overflow-hidden"
+          >
+            <span
+              id="alternating-text"
+              class="text-[var(--accent)] font-extrabold inline-block"
+            >
+              Teboho Xaba
+            </span>
+          </div>
+        </div>
+
+        <p
+          class="mt-6 md:mt-10 text-lg md:text-xl text-[var(--text-secondary)] max-w-3xl mx-auto animate-fade-up"
+        >
+          I'm a frontend software engineer who crafts responsive, performant, and beautiful web experiences with modern frontend technologies.
+    </p>
+        </p>
+
+        <div
+          class="mt-12 flex flex-col sm:flex-row justify-center gap-5 md:gap-8 animate-fade-up"
+          style="animation-delay: 0.8s"
+        >
+          <a
+            href="#projects"
+            class="inline-block px-8 py-4 bg-[var(--accent)] hover:brightness-110 rounded-full font-medium transition-all duration-300 transform hover:scale-105 shadow-lg"
+          >
+            View Projects
+          </a>
+          <a
+            href="#contact"
+            class="inline-block px-8 py-4 border border-[var(--text-secondary)] hover:border-[var(--accent)] rounded-full font-medium transition-all duration-300"
+          >
+            Get in Touch
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="py-24">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <h2
+          class="text-4xl md:text-5xl font-bold text-center mb-16 animate-fade-up"
+        >
+          Tech Stack & Tools
+        </h2>
+        <div
+          class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-6 md:gap-8"
+        >
+          <div
+            class="p-6 rounded-xl text-center transition-all duration-400 hover:scale-105 hover:shadow-xl animate-fade-up bg-[var(--card)]/70 backdrop-blur-sm"
+            style="animation-delay: 0.1s"
+          >
+            HTML
+          </div>
+          <div
+            class="p-6 rounded-xl text-center transition-all duration-400 hover:scale-105 hover:shadow-xl animate-fade-up bg-[var(--card)]/70 backdrop-blur-sm"
+            style="animation-delay: 0.15s"
+          >
+            CSS
+          </div>
+          <div
+            class="p-6 rounded-xl text-center transition-all duration-400 hover:scale-105 hover:shadow-xl animate-fade-up bg-[var(--card)]/70 backdrop-blur-sm"
+            style="animation-delay: 0.2s"
+          >
+            JavaScript
+          </div>
+          <div
+            class="p-6 rounded-xl text-center transition-all duration-400 hover:scale-105 hover:shadow-xl animate-fade-up bg-[var(--card)]/70 backdrop-blur-sm"
+            style="animation-delay: 0.25s"
+          >
+            Tailwind CSS
+          </div>
+          <div
+            class="p-6 rounded-xl text-center transition-all duration-400 hover:scale-105 hover:shadow-xl animate-fade-up bg-[var(--card)]/70 backdrop-blur-sm"
+            style="animation-delay: 0.3s"
+          >
+            Bootstrap
+          </div>
+          <div
+            class="p-6 rounded-xl text-center transition-all duration-400 hover:scale-105 hover:shadow-xl animate-fade-up bg-[var(--card)]/70 backdrop-blur-sm"
+            style="animation-delay: 0.35s"
+          >
+            Node.js
+          </div>
+          <div
+            class="p-6 rounded-xl text-center transition-all duration-400 hover:scale-105 hover:shadow-xl animate-fade-up bg-[var(--card)]/70 backdrop-blur-sm"
+            style="animation-delay: 0.4s"
+          >
+            Litmus
+          </div>
+          <div
+            class="p-6 rounded-xl text-center transition-all duration-400 hover:scale-105 hover:shadow-xl animate-fade-up bg-[var(--card)]/70 backdrop-blur-sm"
+            style="animation-delay: 0.45s"
+          >
+            VS Code
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="py-24">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <h2
+          class="text-4xl md:text-5xl font-bold text-center mb-16 animate-fade-up"
+        >
+          Selected Projects
+        </h2>
+        <div class="grid md:grid-cols-2 gap-8">
+          <div
+            class="p-8 rounded-2xl transition-all duration-500 hover:shadow-2xl hover:scale-[1.03] animate-fade-up bg-[var(--card)]/70 backdrop-blur-sm"
+            style="animation-delay: 0.1s"
+          >
+            <h3 class="text-2xl font-bold mb-4">Kasha Decor Newsletter</h3>
+            <p class="text-[var(--text-secondary)] mb-3">
+              Promotional HTML email template • mobile-first • table-based •
+              inline CSS
+            </p>
+            <p class="text-sm text-[var(--accent)]">
+              HTML • CSS • Responsive Email
+            </p>
+          </div>
+          <!-- Repeat similar structure for other projects (shortened for brevity) -->
+          <div
+            class="p-8 rounded-2xl transition-all duration-500 hover:shadow-2xl hover:scale-[1.03] animate-fade-up bg-[var(--card)]/70 backdrop-blur-sm"
+            style="animation-delay: 0.2s"
+          >
+            <h3 class="text-2xl font-bold mb-4">Apex Bank</h3>
+            <p class="text-[var(--text-secondary)] mb-3">
+              Production-grade banking simulation • financial logic • security
+              practices
+            </p>
+            <p class="text-sm text-[var(--accent)]">
+              HTML • CSS • JavaScript (OOP)
+            </p>
+          </div>
+          <!-- Add remaining two projects similarly -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-24">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8 text-center">
+        <h2 class="text-4xl md:text-5xl font-bold mb-10 animate-fade-up">
+          Get in Touch
+        </h2>
+        <p
+          class="text-lg text-[var(--text-secondary)] mb-12 max-w-2xl mx-auto animate-fade-up"
+          style="animation-delay: 0.2s"
+        >
+          Feel free to reach out for collaborations, questions, or just to say
+          hi!
+        </p>
+        <a
+          href="mailto:your.email@example.com"
+          class="inline-block px-10 py-5 bg-[var(--accent)] hover:brightness-110 rounded-full text-lg font-medium transition-all duration-300 transform hover:scale-105 shadow-lg animate-fade-up"
+          style="animation-delay: 0.4s"
+        >
+          Send Email →
+        </a>
+      </div>
+    </section>
+
+    <script>
+      // Theme handling
+      const themeToggle = document.getElementById("theme-toggle");
+      const html = document.documentElement;
+
+      function setTheme(theme) {
+        html.setAttribute("data-theme", theme);
+        localStorage.setItem("theme", theme);
+        themeToggle.innerHTML =
+          theme === "dark"
+            ? '<i class="fas fa-moon"></i>'
+            : '<i class="fas fa-sun"></i>';
+      }
+
+      // Init theme
+      const savedTheme = localStorage.getItem("theme");
+      if (savedTheme) {
+        setTheme(savedTheme);
+      } else if (window.matchMedia("(prefers-color-scheme: dark)").matches) {
+        setTheme("dark");
+      } else {
+        setTheme("light");
+      }
+
+      themeToggle.addEventListener("click", () => {
+        const current = html.getAttribute("data-theme");
+        setTheme(current === "dark" ? "light" : "dark");
+      });
+
+      // Mobile menu
+      const menuBtn = document.getElementById("menu-btn");
+      const mobileMenu = document.getElementById("mobile-menu");
+      menuBtn.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+        menuBtn.querySelector("i").classList.toggle("fa-bars");
+        menuBtn.querySelector("i").classList.toggle("fa-times");
+      });
+
+      document.querySelectorAll("#mobile-menu a").forEach((link) => {
+        link.addEventListener("click", () => {
+          mobileMenu.classList.add("hidden");
+          menuBtn.querySelector("i").classList.add("fa-bars");
+          menuBtn.querySelector("i").classList.remove("fa-times");
+        });
+      });
+
+      // Navbar background
+      window.addEventListener("scroll", () => {
+        const header = document.querySelector("header");
+        if (window.scrollY > 80) {
+          header.classList.add(
+            "bg-opacity-80",
+            "border-b",
+            "border-gray-800/30"
+          );
+        } else {
+          header.classList.remove(
+            "bg-opacity-80",
+            "border-b",
+            "border-gray-800/30"
+          );
+        }
+      });
+
+      // Scroll animations
+      const fadeEls = document.querySelectorAll(".animate-fade-up");
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("visible");
+            }
+          });
+        },
+        { threshold: 0.12 }
+      );
+
+      fadeEls.forEach((el) => observer.observe(el));
+
+      // Smoother alternating text
+      const texts = ["Teboho Xaba", "a Frontend Engineer"];
+      const textEl = document.getElementById("alternating-text");
+      let index = 0;
+
+      function switchText() {
+        textEl.style.opacity = "0";
+        textEl.style.transform = "translateY(16px) scale(0.96)";
+
+        setTimeout(() => {
+          index = (index + 1) % texts.length;
+          textEl.textContent = texts[index];
+          textEl.style.opacity = "1";
+          textEl.style.transform = "translateY(0) scale(1)";
+        }, 800);
+      }
+
+      setTimeout(() => {
+        setInterval(switchText, 3200);
+      }, 2200);
+    </script>
+  </body>
+</html>
