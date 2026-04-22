@@ -12,12 +12,12 @@
 
     <style>
       :root {
-        --bg-primary: #0a0e17;
-        --bg-secondary: #111827;
-        --text-primary: #f3f4f6;
-        --text-secondary: #9ca3af;
+        --bg-primary: #000;
+        --bg-secondary: #222;
+        --text-primary: #fff;
+        --text-secondary: #ccc;
         --accent: #60a5fa;
-        --card: #1f2937;
+        --card: #0e0e0e;
       }
 
       [data-theme="light"] {
@@ -63,18 +63,18 @@
   <body>
     <!-- Navbar -->
     <header
-      class="fixed top-0 left-0 right-0 z-50 transition-all duration-500 backdrop-blur-sm"
+      class="fixed top-0 left-0 right-0 z-50 pt-10 transition-all duration-500"
     >
-      <div class="mx-auto max-w-7xl px-6 lg:px-8">
-        <div class="flex items-center justify-between h-20">
-          <a
+      <div class="m-max-w-7xl px-6 lg:px-8">
+        <div class="flex items-center justify-center h-20">
+          <!-- <a
             href="#"
             class="text-2xl font-bold tracking-tight hover:text-[var(--accent)] transition-colors"
           >
             Teboho
-          </a>
+          </a> -->
 
-          <div class="flex items-center gap-8">
+          <div class="flex items-center justify-center gap-8 rounded-[3.125rem] border border-white border-opacity-15 px-8 py-3.5 backdrop-blur-[6.1px]">
             <nav class="hidden md:flex items-center space-x-10">
               <a
                 href="#home"
@@ -147,7 +147,7 @@
         <h1
           class="text-6xl sm:text-7xl md:text-8xl font-extrabold tracking-tight mb-5 md:mb-7"
         >
-          Hi 👋🏽
+          Hi, there 👋🏽
         </h1>
 
         <div
@@ -206,9 +206,10 @@
           class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-6 md:gap-8"
         >
           <div
-            class="p-6 rounded-xl text-center transition-all duration-400 hover:scale-105 hover:shadow-xl hover:background-color-blue hover:color-white animate-fade-up bg-[var(--card)]/70 backdrop-blur-sm"
+            class="p-6 rounded-xl text-center transition-all duration-400 hover:scale-105 hover:shadow-xl hover:color-white animate-fade-up bg-[var(--card)]/70 backdrop-blur-sm"
             style="animation-delay: 0.1s"
           >
+          <img src="" alt="">
             HTML
           </div>
           <div
@@ -239,7 +240,7 @@
             class="p-6 rounded-xl text-center transition-all duration-400 hover:scale-105 hover:shadow-xl animate-fade-up bg-[var(--card)]/70 backdrop-blur-sm"
             style="animation-delay: 0.35s"
           >
-            Node.js
+            Supabase
           </div>
           <div
             class="p-6 rounded-xl text-center transition-all duration-400 hover:scale-105 hover:shadow-xl animate-fade-up bg-[var(--card)]/70 backdrop-blur-sm"
@@ -252,6 +253,56 @@
             style="animation-delay: 0.45s"
           >
             VS Code
+          </div>
+          <div
+            class="p-6 rounded-xl text-center transition-all duration-400 hover:scale-105 hover:shadow-xl animate-fade-up bg-[var(--card)]/70 backdrop-blur-sm"
+            style="animation-delay: 0.45s"
+          >
+            SQL
+          </div>
+          <div
+            class="p-6 rounded-xl text-center transition-all duration-400 hover:scale-105 hover:shadow-xl animate-fade-up bg-[var(--card)]/70 backdrop-blur-sm"
+            style="animation-delay: 0.45s"
+          >
+            MSSQL
+          </div>
+          <div
+            class="p-6 rounded-xl text-center transition-all duration-400 hover:scale-105 hover:shadow-xl animate-fade-up bg-[var(--card)]/70 backdrop-blur-sm"
+            style="animation-delay: 0.45s"
+          >
+            Databricks
+          </div>
+          <div
+            class="p-6 rounded-xl text-center transition-all duration-400 hover:scale-105 hover:shadow-xl animate-fade-up bg-[var(--card)]/70 backdrop-blur-sm"
+            style="animation-delay: 0.45s"
+          >
+            Power BI
+          </div>
+          <div
+            class="p-6 rounded-xl text-center transition-all duration-400 hover:scale-105 hover:shadow-xl animate-fade-up bg-[var(--card)]/70 backdrop-blur-sm"
+            style="animation-delay: 0.45s"
+          >
+            Excel
+          </div>
+          
+          <div
+            class="p-6 rounded-xl text-center transition-all duration-400 hover:scale-105 hover:shadow-xl animate-fade-up bg-[var(--card)]/70 backdrop-blur-sm"
+            style="animation-delay: 0.45s"
+          >
+            Canva
+          </div>
+          
+          <div
+            class="p-6 rounded-xl text-center transition-all duration-400 hover:scale-105 hover:shadow-xl animate-fade-up bg-[var(--card)]/70 backdrop-blur-sm"
+            style="animation-delay: 0.45s"
+          >
+            Big Query
+          </div>
+          <div
+            class="p-6 rounded-xl text-center transition-all duration-400 hover:scale-105 hover:shadow-xl animate-fade-up bg-[var(--card)]/70 backdrop-blur-sm"
+            style="animation-delay: 0.45s"
+          >
+            Miro
           </div>
         </div>
       </div>
@@ -267,9 +318,10 @@
         </h2>
         <div class="grid md:grid-cols-2 gap-8">
           <div
-            class="p-8 rounded-2xl transition-all duration-500 hover:shadow-2xl hover:scale-[1.03] animate-fade-up bg-[var(--card)]/70 backdrop-blur-sm"
+            class="p-8 rounded-2xl transition-all duration-500 hover:shadow-2xl hover:scale-[1.03] animate-fade-up bg-[var(--card)] backdrop-blur-sm"
             style="animation-delay: 0.1s"
           >
+          <img src="Images/KashaDecor.png" alt="">
             <h3 class="text-2xl font-bold mb-4">Kasha Decor Newsletter</h3>
             <p class="text-[var(--text-secondary)] mb-3">
               Promotional HTML email template • mobile-first • table-based •
@@ -281,16 +333,17 @@
           </div>
           <!-- Repeat similar structure for other projects (shortened for brevity) -->
           <div
-            class="p-8 rounded-2xl transition-all duration-500 hover:shadow-2xl hover:scale-[1.03] animate-fade-up bg-[var(--card)]/70 backdrop-blur-sm"
+            class="p-8 rounded-2xl transition-all duration-500 hover:shadow-2xl hover:scale-[1.03] animate-fade-up bg-[var(--card)] backdrop-blur-sm"
             style="animation-delay: 0.2s"
           >
+          <img src="Images/Apex Bank I Dashboard.png" alt="Apex Bank" width="1980" class="w-full rounded-3xl tablet:rounded-2xl h-[520px]">
             <h3 class="text-2xl font-bold mb-4">Apex Bank</h3>
             <p class="text-[var(--text-secondary)] mb-3">
               Production-grade banking simulation • financial logic • security
               practices
             </p>
             <p class="text-sm text-[var(--accent)]">
-              HTML • CSS • JavaScript (OOP)
+              HTML • CSS • JavaScript • Supabase • PostgreSQL
             </p>
           </div>
           <!-- Add remaining two projects similarly -->
@@ -312,7 +365,7 @@
           hi!
         </p>
         <a
-          href="mailto:your.email@example.com"
+          href="mailto:tebohoxaba99@gmail.com"
           class="inline-block px-10 py-5 bg-[var(--accent)] hover:brightness-110 rounded-full text-lg font-medium transition-all duration-300 transform hover:scale-105 shadow-lg animate-fade-up"
           style="animation-delay: 0.4s"
         >
